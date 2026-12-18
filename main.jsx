@@ -44,7 +44,7 @@ function App() {
   const [intro, setIntro] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches);
   return <>
     {intro ? <main className="intro">
-      <div className={ready ? 'portrait ready' : 'portrait'} role="img" aria-label="A woman and a man alternate between six sunglasses styles and expressions"
+      <div className={ready ? 'portrait ready' : 'portrait'} role="img" aria-label="A woman and a man alternate between four sunglasses styles and expressions"
         onAnimationEnd={event => {
           if (event.animationName === 'looks') setIntro(false);
         }}>

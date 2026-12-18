@@ -7,14 +7,12 @@ main { min-height:100svh; display:grid; place-items:center; overflow:hidden; pos
   transform:scale(.83);
   border-radius:50%; box-shadow:0 0 0 1.2vmin #ffda4c;
 }
-.portrait img { display:block; width:300%; height:200%; animation:looks 4.6s steps(1,end) both paused }
+.portrait img { display:block; width:300%; height:200%; animation:looks 3.2s steps(1,end) both paused }
 @keyframes looks {
   0% { transform:translate(0,0) }
-  19% { transform:translate(-33.333333%,0) }
-  34% { transform:translate(-66.666667%,0) }
-  49% { transform:translate(0,-50%) }
-  64% { transform:translate(-33.333333%,-50%) }
-  79%,100% { transform:translate(-66.666667%,-50%) }
+  25% { transform:translate(-33.333333%,0) }
+  50% { transform:translate(-66.666667%,0) }
+  75%,100% { transform:translate(0,-50%) }
 }
 
 .home { background:radial-gradient(ellipse,#193fbe,#0c256f 80%); padding:70px 0 }
