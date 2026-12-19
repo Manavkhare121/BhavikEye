@@ -5,7 +5,7 @@ import './style.css';
 const links = [
   ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://search.google.com/local/writereview?placeid=ChIJh2sDCoFDfDkRl0T6vni9ph4'],
   ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/bhavikeyeplus1?evlk=eW5wMnB5ZHB3eXQ2'],
-  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'Follow this link to join my WhatsApp group: https://chat.whatsapp.com/LoaHl9B2GBR5n3P0SKq2oN?s=sw&p=a&iam=2']
+  ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://chat.whatsapp.com/LoaHl9B2GBR5n3P0SKq2oN?s=sw&p=a&iam=2']
 ];
 
 function Shades() {
