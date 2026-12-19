@@ -3,8 +3,8 @@ import { createRoot } from 'react-dom/client';
 import './style.css';
 
 const links = [
-  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://www.google.com/maps/search/Bhavik+Eye'],
-  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/explore/search/keyword/?q=Bhavik%20Eye'],
+  ['Google', import.meta.env.VITE_GOOGLE_URL || 'https://search.google.com/local/writereview?placeid=ChIJh2sDCoFDfDkRl0T6vni9ph4'],
+  ['Instagram', import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/bhavikeyeplus1?evlk=eW5wMnB5ZHB3eXQ2'],
   ['WhatsApp', import.meta.env.VITE_WHATSAPP_URL || 'https://wa.me/?text=Bhavik%20Eye']
 ];
 
